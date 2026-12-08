@@ -630,7 +630,7 @@ Most of the HMI is also available inside WoW: click the orange **L** on your min
 - **Left tabs:** General, Support (OOC, Kicks, Defensives, Items, Dispels, Racials, Utility, PvP; Healing as its own tab for healer classes), Rotation (Opener, Single Target, AoE, and Leveling in Forever), and in Retail a **Potions** tab where you pick your combat, health and mana potion and when to drink them.
 - **Every line** has a switch, its CD box and the numbers of its condition, which you can type into. The **...** menu of a line moves it up or down, adds a line below it, opens the condition editor, or deletes it (second click to confirm). **+ Add line** at the bottom adds a spell to the page.
 - **General → Window size** scales this window and the LEGENDARY window from 100 to 300 %, for big screens and TVs.
-- Changes apply at once and are saved about 2 seconds later; an open HMI window follows. A change made in the HMI reaches the in-game window at the next start of the rotation.
+- Changes apply at once and are saved about 2 seconds later; an open HMI window follows. The in-game window keeps its own changes after a `/reload` or relog (they are stored in a character macro named `LegendaryVals`; leave it in place). A change made in the HMI reaches the in-game window after you stop and start the rotation and type `/reload`.
 
 ### Healers: ramp key (Restoration Druid, Discipline, Preservation, Mistweaver)
 
