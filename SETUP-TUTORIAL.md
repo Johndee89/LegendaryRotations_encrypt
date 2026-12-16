@@ -947,7 +947,7 @@ When something does not work as expected, a log of the situation lets us see wha
 **New loader (Retail, Forever)**
 
 - [ ] Windows HDR off, WoW in fullscreen
-- [ ] Legendary Updater: **New loader folder** set, **Update Retail Rotations** or **Update Forever Rotations** clicked
+- [ ] Legendary Updater: **New loader** folder set, **Update** clicked next to **Retail** or **Forever**
 - [ ] Loader: gear icon → Game → **Game Version** set to Retail or Forever (Classic+)
 - [ ] Loader: click your class, pick **Legendary** in **Choose a developer**, the row says "by Legendary" (Refresh List after an update), check the **Rotation Settings** tab
 - [ ] **START**, pick your spec in the pop-up, log into WoW (`/reload` if the loader asks)
