@@ -125,7 +125,7 @@ The General tab controls how the rotation behaves at a high level.
 
 | Setting | Description | Default |
 |---------|-------------|---------|
-| **Use Assisted Highlight Priority** | When enabled, the rotation only handles non-damage tasks (kicks, defensives, dispels, items, healing, utility, major CDs). Damage spells are left to your WeakAura/addon highlight. When disabled, the rotation runs everything in full-auto mode. | Off |
+| **Single Button Assistant: Spell Suggestion for Rotation** | When enabled, the rotation handles kicks, defensives, dispels, items, healing, utility and major CDs itself and casts the damage spell WoW's Single Button Assistant suggests. Put the Single Button Assistant spell from your spellbook on an action bar, or there is no suggestion to read (see [section 12](#12-assisted-highlight-mode-vs-full-auto)). When disabled, the rotation runs everything in full-auto mode. | Off |
 | **Enable Auto Target** | Automatically switches to a nearby enemy target if your current target dies or is invalid. | On |
 | **Start Combat from Out of Combat** | Allows the rotation to fire abilities and start combat when you are out of combat (e.g., pulling). | Off |
 | **HMI Top Most** | Keeps the HMI window on top of all other windows. | Off |
@@ -680,7 +680,7 @@ The rotation supports two fundamental modes:
 
 ### Full Auto Mode (default)
 
-When **"Use Assisted Highlight Priority"** is **unchecked**:
+When **"Single Button Assistant: Spell Suggestion for Rotation"** is **unchecked**:
 
 - The rotation handles **everything**: kicks, defensives, dispels, items, healing, utility, and all damage spells.
 - Spells fire in category priority order every tick.
@@ -688,7 +688,7 @@ When **"Use Assisted Highlight Priority"** is **unchecked**:
 
 ### Assisted Highlight Mode
 
-When **"Use Assisted Highlight Priority"** is **checked**, the damage filler comes from the game
+When **"Single Button Assistant: Spell Suggestion for Rotation"** is **checked**, the damage filler comes from the game
 itself. WoW's built-in **Assisted Combat** (the Single Button Assistant) highlights the spell it
 would press next; the rotation reads that highlight and **casts it for you** at the end of its own
 priority. You do not press anything.
