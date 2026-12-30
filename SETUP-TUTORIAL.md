@@ -901,6 +901,7 @@ These always return `true` but set up targeting for the spell:
 | `MouseoverHasDispellableDebuff` | Mouseover unit has a dispellable debuff. **Includes blacklisted IDs** — use to manually hover-dispel mechanic-critical debuffs. Sets PendingFocusUnit to mouseover. |
 | `MouseoverHasDispellableDebuff(Magic,Curse)` | Same as above, restricted to specific types. |
 | `HasPurgeableBuff(unit)` | Unit has a purgeable buff |
+| `EnemyHealerInRange(yards)` | Arena: the enemy healer is that close, not your target and not in crowd control. The line is cast on the healer. Put it last. |
 | `HasEnrageBuff(unit)` | Unit has an enrage effect |
 | `HasSnareDebuff(unit)` | Unit has a snare effect |
 | `HasPet` | Player has a living pet |
